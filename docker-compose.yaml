@@ -1,0 +1,18 @@
+services:
+  seller:
+    container_name: naxi-seller
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3002:3002"
+    env_file:
+      - .env
+    networks:
+      - naxi-net
+    restart: unless-stopped
+
+networks:
+  naxi-net:
+    external: true
+

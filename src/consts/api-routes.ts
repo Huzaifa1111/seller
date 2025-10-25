@@ -1,0 +1,85 @@
+export const apiRoutes = {
+  auth: {
+    login: `/auth/login`,
+    register: `/auth/register`,
+    forget_password: `/auth/forget-password`,
+    verify_user_account: `/auth/verify-user-account`,
+    reset_password: `auth/reset-password`,
+    resend_otp: `auth/resend-otp`,
+  },
+  user: {
+    password_change: `/user/password-change`,
+    profile_update: `user/profile-update`,
+    update_avatar: `user/update-avatar`,
+    my_profile: `user/my-profile`,
+    add_store_details: `user/add-store-details`,
+    verify_store_details: `user/verify-store-details`,
+  },
+  order: {
+    create_order: `order/create`,
+    downlaod_order_invoice: `order/download-invoice`,
+    order_list: `order/get-all-orders`,
+    single_order: `order/view`,
+    update_order_status: `order/update/status`,
+    track_order: `order/track-order`,
+    // order file lists
+    order_file_lists: `/order-files/get-all`,
+    order_track_query: `/order/track-order`,
+    create_file_order: `/order-files/upload`,
+    download_file_sample: `order-files/download-sample-file`,
+    order_file_stats: `/order-files/get-files-stats`,
+    order_order_stats: `/order/get-orders-stats`,
+    download_order_file: '/order-files/download-seller-file',
+  },
+  products: {
+    get_products: `/seller/products/get-all`,
+    get_all_my_products: `/seller/products/get-my-products`,
+    create_products: `/products/create`,
+    update_products: `/products/update`,
+    view_by_id_products: `/products/view`,
+    get_my_products_creation: `/products/get-creation-data`,
+    get_categories: `/products/get-creation-data`,
+    get_filters_data: '/products/get-filters-data',
+    get_single_products: `/seller/products/view?slug=`,
+    get_my_product_details: `/products/view?productId=`,
+    download_product_csv_data: `/seller/products/download-product-order-file`,
+    delete_products: `/products/delete`,
+  },
+  subscriptions: {
+    get_all_subscriptions: `/subscription/get-all-plans`,
+    get_checkout_subscriptions: `/subscription/get-checkout-data`,
+    get_subscriptions_history: `/subscription/get-history`,
+    create_customer_payment_method: `/subscription/create-customer`,
+    create_subscription: `/subscription/subscribe`,
+    cancel_subscription: `/subscription/cancel`,
+    delete_payment_method: `/subscription/delete-payment-method`,
+  },
+  wallet:{
+    payoutDetailsAdd: '/seller-payout-details/add',
+    getPayoutDetails: '/seller-payout-details/get-all',
+    deletePayoutDetials: '/seller-payout-details/delete',
+    get_all_wallet_transaction: '/wallet/my-wallet-transactions',
+    get_wallet_transaction_stats: '/wallet/get-all-transactions-stats',
+    get_my_default_payout_details: '/seller-payout-details/get-my-default-payout-details',
+    create_withdrawl_req:'/wallet/create-withdrawl-request',
+
+
+  },
+  dashboard: {
+    dashboard_stats1: `/dashboard/seller/stats-1`,
+    dashboard_stats2: `/dashboard/seller/stats-2`,
+  },
+  checkout: {
+    order_checkout: `/seller/order-chekout`,
+  },
+  demandProductRequest: {
+    create_order: `order/create`,
+    order_list: `order/get-all-orders`,
+    single_order: `order/view`,
+    update_order_status: `order/update/status`,
+  },
+
+  common: {
+    countries: `countries`,
+  },
+};
